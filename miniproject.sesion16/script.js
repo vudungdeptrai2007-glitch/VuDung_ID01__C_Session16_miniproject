@@ -1,22 +1,19 @@
 let tasks = [
-    {
-        id: 1,
-        text: "quét nhà",
-        completed: false 
-    },
-    {
-        id : 2,
-        text:'giặt quần áo',
-        completed : false
-    },
 
+    "quét nhà ",
+    "giặt quần áo",
+]
 
-];
-function render() {
+let list = document.getElementById("todoList")
 
-    const list = document.elementById("taskList");
-    list.innerHTML = "taskList ";
-    for (let i = 0; i <= tasks.length; i++) {
-        let tasks = tasks[i];
-    }
+function renderList() {
+    list.innerHTML = "";
+
+    tasks.forEach(task => {
+        let lists = document.createElement("lists")
+        li.textContent = task
+        list.appendChild(li)
+    })
 }
+
+renderList()
